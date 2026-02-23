@@ -1,0 +1,13 @@
+{
+    "name": "multicine/sistema-reservas",
+    "description": "Sistema de Reservas para Multicine — PHP 8.2 POO sin base de datos",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
